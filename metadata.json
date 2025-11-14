@@ -1,0 +1,64 @@
+{
+  "dataset_name": "Ugandan Local Food Recipes Dataset",
+  "version": "1.0",
+  "description": "Multimodal dataset containing images and JSON recipe data for Ugandan local foods",
+  "created_date": "2025-01-01",
+  "last_updated": "2025-01-01",
+  "creators": [
+    {
+      "name": "[Your Name]",
+      "affiliation": "[Your Institution]"
+    }
+  ],
+  "total_samples": 1000,
+  "data_types": ["images", "text"],
+  "formats": {
+    "images": "JPG",
+    "text": "JSON"
+  },
+  "categories": [
+    "groundnut_sauce",
+    "matoke",
+    "luwombo",
+    "posho",
+    "rolex",
+    "waragi",
+    "nakati",
+    "malakwang",
+    "boo",
+    "other_ugandan_dishes"
+  ],
+  "image_specifications": {
+    "format": "JPG",
+    "resolution": "Various",
+    "color_space": "RGB"
+  },
+  "json_structure": {
+    "recipe_fields": [
+      "recipe_name",
+        "cultural_notes",
+        "local_name",
+      "ingredients",
+       "origin_region",
+      "cultural_significance",
+        "type_of_dish",
+      "instructions",
+      "preparation_time",
+      "cooking_time",
+      "difficulty_level",
+      "health_benefits"
+    ]
+  },
+  "collection_method": "Community contributions and collaboration with local Ugandan chefs",
+  "potential_use_cases": [
+    "Food image classification",
+    "Recipe generation",
+    "Cross-modal retrieval",
+    "Cultural heritage preservation",
+    "Nutritional analysis"
+  ],
+  "contact": {
+    "name": "Nabunya Desire Christine",
+    "email": "desirenabunya8@gmail.com"
+  }
+}
